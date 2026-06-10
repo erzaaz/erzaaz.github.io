@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Saya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-card {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 450px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .avatar {
+            width: 100px;
+            height: 100px;
+            background-color: #2a2a2a;
+            border: 2px solid #4caf50;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 32px;
+        }
+
+        h1 {
+            font-size: 24px;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+
+        .role {
+            font-size: 16px;
+            color: #4caf50;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+            text-align: left;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: flex-start;
+            margin-bottom: 24px;
+        }
+
+        .skill-tag {
+            background-color: #2a2a2a;
+            color: #e0e0e0;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            border: 1px solid #444;
+        }
+
+        .divider {
+            border: 0;
+            height: 1px;
+            background: #333;
+            margin-bottom: 24px;
+        }
+
+        .fun-fact {
+            font-size: 14px;
+            color: #b0b0b0;
+            font-style: italic;
+            line-height: 1.6;
+            text-align: left;
+            background-color: #1a1a1a;
+            padding: 15px;
+            border-left: 3px solid #4caf50;
+            border-radius: 0 8px 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="avatar">🌱</div>
+        
+        <h1>Liyana Azlan</h1>
+        <div class="role">Accountant</div>
+        
+        <hr class="divider">
+        
+        <div class="section-title">Kemahiran</div>
+        <div class="skills-container">
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Accounting</span>
+            </div>
+        
+        <div class="section-title">Fakta Menarik</div>
+        <div class="fun-fact">
+            "Saya suka berkebun"
+        </div>
+    </div>
+
+</body>
+</html>
